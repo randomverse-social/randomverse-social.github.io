@@ -3,12 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <base href="/about/" />
-
     <title>About Randomverse — Social, without expectations.</title>
-
-    <meta property="og:locale" content="en_US" />
-    <meta property="og:locale:alternate" content="ar_YE" />
-
     <meta
       name="description"
       content="Randomverse is an algorithm-free, privacy-first social platform built for serendipitous content discovery. Every post deserves a chance to be discovered worldwide."
@@ -22,37 +17,31 @@
 
     <meta name="robots" content="index, follow" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
     <meta name="theme-color" content="#0A0B12" />
-
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-
     <!-- Canonical -->
     <link rel="canonical" href="https://randomverse-social.vercel.app/about/" />
-
     <!-- Language versions -->
     <link
       rel="alternate"
       hreflang="en"
       href="https://randomverse-social.vercel.app/about/"
     />
-
     <link
       rel="alternate"
       hreflang="ar"
       href="https://randomverse-social.vercel.app/about/ar/"
     />
-
     <link
       rel="alternate"
       hreflang="x-default"
       href="https://randomverse-social.vercel.app/about/"
     />
-
     <!-- Favicon -->
     <link rel="icon" type="image/x-icon" href="favicon.ico" />
-
     <!-- Open Graph -->
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:locale:alternate" content="ar_AE" />
     <meta
       property="og:title"
       content="Randomverse — Social, without expectations."
@@ -60,7 +49,7 @@
 
     <meta
       property="og:description"
-      content="A privacy-first social platform built for serendipitous content discovery. Every post deserves a chance to be discovered worldwide."
+      content="Randomverse is an algorithm-free, privacy-first social platform built for serendipitous content discovery. Every post deserves a chance to be discovered worldwide."
     />
 
     <meta
@@ -69,17 +58,19 @@
     />
 
     <meta property="og:type" content="website" />
-
     <meta property="og:site_name" content="Randomverse" />
-
     <meta
       property="og:image"
       content="https://ggkghtuxlwnkmwrwtows.supabase.co/storage/v1/object/public/logo/logo.png"
     />
 
+    <meta
+      property="og:image:alt"
+      content="Randomverse — Social, without expectations."
+    />
+
     <!-- Twitter / X -->
     <meta name="twitter:card" content="summary_large_image" />
-
     <meta
       name="twitter:title"
       content="Randomverse — Social, without expectations."
@@ -87,7 +78,7 @@
 
     <meta
       name="twitter:description"
-      content="A privacy-first social platform built for serendipitous content discovery. Every post deserves a chance to be discovered worldwide."
+      content="Randomverse is an algorithm-free, privacy-first social platform built for serendipitous content discovery. Every post deserves a chance to be discovered worldwide."
     />
 
     <meta
@@ -100,6 +91,7 @@
       {
         "@context": "https://schema.org",
         "@type": "Organization",
+        "@id": "https://randomverse-social.vercel.app/#organization",
         "name": "Randomverse",
         "url": "https://randomverse-social.vercel.app/",
         "logo": "https://ggkghtuxlwnkmwrwtows.supabase.co/storage/v1/object/public/logo/logo.png",
@@ -126,20 +118,22 @@
         ]
       }
     </script>
-
     <!-- Randomverse application structured data -->
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
         "@type": "WebApplication",
+        "@id": "https://randomverse-social.vercel.app/#application",
         "name": "Randomverse",
         "url": "https://randomverse-social.vercel.app/",
-        "description": "A social platform built for serendipitous content discovery.",
+        "description": "An algorithm-free social platform built for serendipitous content discovery.",
         "applicationCategory": "SocialNetworkingApplication",
-        "operatingSystem": "All"
+        "operatingSystem": "Android, Web, IOS",
+        "publisher": {
+          "@id": "https://randomverse-social.vercel.app/#organization"
+        }
       }
     </script>
-
     <!-- Google tag (gtag.js) -->
     <script
       async
@@ -147,14 +141,14 @@
     ></script>
     <script>
       window.dataLayer = window.dataLayer || [];
+
       function gtag() {
         dataLayer.push(arguments);
       }
-      gtag("js", new Date());
 
+      gtag("js", new Date());
       gtag("config", "G-JJZF5SRP3C");
     </script>
-
     <!-- Styles -->
     <link rel="stylesheet" href="css/base.css" />
     <link rel="stylesheet" href="css/sticky-navbar.css" />
