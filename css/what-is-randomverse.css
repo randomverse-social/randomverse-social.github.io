@@ -94,20 +94,14 @@
 }
 
 .what-is__card-label {
-  margin: 0 0 14px;
-
-  color: var(--secondary);
-
-  font-size: 1.0rem;
+  margin: 0;
   font-weight: 750;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
 }
 
 .what-is__card h3 {
   width: 100%;
 
-  margin: 0;
+  margin: 20px 0 0;
 
   font-size: clamp(2.2rem, 4vw, 3.8rem);
   font-weight: 750;
