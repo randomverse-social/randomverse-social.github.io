@@ -3,7 +3,9 @@
   <head>
     <meta charset="UTF-8" />
     <base href="/about/ar/" />
+
     <title>Randomverse عن</title>
+
     <meta
       name="description"
       content="Randomverse منصة اجتماعية خالية من خوارزميات التوصية التقليدية، تتيح اكتشاف محتوى متنوع من أشخاص حول العالم بشكل عفوي."
@@ -19,11 +21,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#0A0B12" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
     <!-- Canonical -->
     <link
       rel="canonical"
       href="https://randomverse-social.vercel.app/about/ar/"
     />
+
     <!-- Language versions -->
     <link
       rel="alternate"
@@ -40,8 +44,10 @@
       hreflang="x-default"
       href="https://randomverse-social.vercel.app/about/"
     />
+
     <!-- Favicon -->
     <link rel="icon" type="image/x-icon" href="../favicon.ico" />
+
     <!-- Open Graph -->
     <meta property="og:locale" content="ar_AE" />
     <meta property="og:locale:alternate" content="en_US" />
@@ -59,6 +65,7 @@
 
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Randomverse" />
+
     <meta
       property="og:image"
       content="https://ggkghtuxlwnkmwrwtows.supabase.co/storage/v1/object/public/logo/logo.png"
@@ -115,6 +122,7 @@
         ]
       }
     </script>
+
     <!-- Randomverse application structured data -->
     <script type="application/ld+json">
       {
@@ -131,7 +139,8 @@
         }
       }
     </script>
-    <!-- Google tag (gtag.js) -->
+
+    <!-- Google Analytics -->
     <script
       async
       src="https://www.googletagmanager.com/gtag/js?id=G-JJZF5SRP3C"
@@ -147,12 +156,15 @@
       gtag("config", "G-JJZF5SRP3C");
     </script>
 
+    <!-- Redirect legacy GitHub Pages URLs -->
     <script>
-      if (
-        window.location.hostname === "https://randomverse-social.github.io/ar/"
-      ) {
+      if (window.location.hostname === "randomverse-social.github.io") {
+        const isArabic = window.location.pathname.includes("/ar");
+
         window.location.replace(
-          "https://randomverse-social.vercel.app/about/ar/",
+          isArabic
+            ? "https://randomverse-social.vercel.app/about/ar/"
+            : "https://randomverse-social.vercel.app/about/",
         );
       }
     </script>
@@ -163,6 +175,7 @@
     <link rel="stylesheet" href="../css/hero.css" />
     <link rel="stylesheet" href="../css/dice.css" />
     <link rel="stylesheet" href="../css/what-is-randomverse.css" />
+    <link rel="stylesheet" href="../css/the-idea.css" />
     <link rel="stylesheet" href="../css/why-randomverse.css" />
     <link rel="stylesheet" href="../css/for-users.css" />
     <link rel="stylesheet" href="../css/for-creators.css" />
@@ -179,7 +192,7 @@
       <div class="container site-nav__inner">
         <a
           class="site-nav__brand"
-          href="./"
+          href="https://randomverse-social.vercel.app/"
           aria-label="الصفحة الرئيسية لـ Randomverse"
         >
           <img src="../assets/logo/logo.png" alt="Randomverse" />
@@ -194,7 +207,7 @@
           <a href="#for-creators">لصنّاع المحتوى</a>
           <a href="#privacy">الخصوصية</a>
           <a href="#behind-randomverse">خلف Randomverse</a>
-          <a class="site-nav__language" href="../"> English </a>
+          <a class="site-nav__language" href="../">English</a>
         </div>
 
         <button
@@ -218,14 +231,13 @@
           <a href="#for-creators">لصنّاع المحتوى</a>
           <a href="#privacy">الخصوصية</a>
           <a href="#behind-randomverse">خلف Randomverse</a>
-          <a class="site-nav__language" href="../"> English </a>
+          <a class="site-nav__language" href="../">English</a>
         </div>
       </div>
     </nav>
 
     <main id="main-content">
-      <!-- HERO -->
-
+      <!-- Hero -->
       <section class="hero" aria-labelledby="hero-title">
         <div class="hero__glow hero__glow--purple"></div>
         <div class="hero__glow hero__glow--cyan"></div>
@@ -318,20 +330,19 @@
 
             <div class="dice__shadow"></div>
           </div>
-
-          <a
-            class="hero__scroll"
-            href="#what-is-randomverse"
-            aria-label="انتقل لاكتشاف Randomverse"
-          >
-            <span>استكشف</span>
-            <span class="hero__scroll-line"></span>
-          </a>
         </div>
+
+        <a
+          class="hero__scroll"
+          href="#what-is-randomverse"
+          aria-label="انتقل لاكتشاف Randomverse"
+        >
+          <span>استكشف</span>
+          <span class="hero__scroll-line"></span>
+        </a>
       </section>
 
-      <!-- WHAT IS RANDOMVERSE -->
-
+      <!-- What is Randomverse -->
       <section id="what-is-randomverse" class="section what-is">
         <div class="container">
           <div class="what-is__intro reveal">
@@ -350,63 +361,57 @@
               منشورات من أشخاص حول العالم في موجز عالمي واحد.
             </p>
           </div>
+        </div>
+      </section>
 
-          <div class="what-is__visual">
-            <div id="the-idea" class="what-is__card what-is__card--main reveal">
-              <div>
-                <span></span>
-                <span></span>
-                <span></span>
+      <!-- The Idea: independent section -->
+      <section id="the-idea" class="section idea">
+        <div class="container">
+          <div class="idea__intro reveal">
+            <p class="eyebrow">الفكرة</p>
+
+            <h2 class="section-title">
+              افتح. مرّر.
+              <span class="gradient-text">اكتشف.</span>
+            </h2>
+
+            <p class="section-description">
+              لا حاجة لبناء قاعدة من المتابعين، ولا للمنافسة على جذب الانتباه.
+              مجرد موجز عالمي متجدد باستمرار، يضم صوراً ومقاطع فيديو ومنشورات
+              نصية من أشخاص حول العالم، بمن فيهم أشخاص ربما لم تكن لتصادفهم لولا
+              ذلك.
+            </p>
+          </div>
+
+          <div class="idea__principles">
+            <article class="principle-card reveal">
+              <div class="principle-card__content">
+                <p class="principle-card__number">01</p>
+                <h3>الفضول أولاً</h3>
+                <p>اكتشف شيئاً لم تكن تبحث عنه.</p>
               </div>
+            </article>
 
-              <div>
-                <p class="eyebrow what-is__card-label">الفكرة</p>
-
-                <h3>
-                  افتح. مرّر.
-                  <span>اكتشف.</span>
-                </h3>
-
-                <p>
-                  لا حاجة لبناء قاعدة من المتابعين، ولا للمنافسة على جذب
-                  الانتباه. مجرد موجز عالمي متجدد باستمرار، يضم صوراً ومقاطع
-                  فيديو ومنشورات نصية من أشخاص حول العالم، بمن فيهم أشخاص ربما
-                  لم تكن لتصادفهم لولا ذلك.
-                </p>
+            <article class="principle-card reveal">
+              <div class="principle-card__content">
+                <p class="principle-card__number">02</p>
+                <h3>اكتشاف عالمي</h3>
+                <p>استكشف لحظات من أشخاص حول العالم.</p>
               </div>
-            </div>
+            </article>
 
-            <div class="what-is__principles">
-              <article class="principle-card reveal">
-                <div class="principle-card__content">
-                  <p class="principle-card__number">01</p>
-                  <h3>الفضول أولاً</h3>
-                  <p>اكتشف شيئاً لم تكن تبحث عنه.</p>
-                </div>
-              </article>
-
-              <article class="principle-card reveal">
-                <div class="principle-card__content">
-                  <p class="principle-card__number">02</p>
-                  <h3>اكتشاف عالمي</h3>
-                  <p>استكشف لحظات من أشخاص حول العالم.</p>
-                </div>
-              </article>
-
-              <article class="principle-card reveal">
-                <div class="principle-card__content">
-                  <p class="principle-card__number">03</p>
-                  <h3>ضغط أقل</h3>
-                  <p>أنشئ وشارك دون السعي وراء الانتباه.</p>
-                </div>
-              </article>
-            </div>
+            <article class="principle-card reveal">
+              <div class="principle-card__content">
+                <p class="principle-card__number">03</p>
+                <h3>ضغط أقل</h3>
+                <p>أنشئ وشارك دون السعي وراء الانتباه.</p>
+              </div>
+            </article>
           </div>
         </div>
       </section>
 
-      <!-- PHILOSOPHY -->
-
+      <!-- Philosophy -->
       <section id="philosophy" class="section philosophy">
         <div class="philosophy__glow philosophy__glow--one"></div>
         <div class="philosophy__glow philosophy__glow--two"></div>
@@ -415,7 +420,7 @@
           <div class="philosophy__content reveal">
             <p class="eyebrow">الفلسفة</p>
 
-            <h2>
+            <h2 class="section-title">
               اجتماعي،
               <span>بلا</span>
               توقعات.
@@ -434,16 +439,13 @@
 
           <div class="philosophy__statement reveal">
             <div class="philosophy__line"></div>
-
             <p>مساحة يكون فيها الفضول أهم من الشعبية.</p>
-
             <div class="philosophy__line"></div>
           </div>
         </div>
       </section>
 
-      <!-- WHY RANDOMVERSE -->
-
+      <!-- Why Randomverse -->
       <section id="why-randomverse" class="section why-randomverse">
         <div class="why-randomverse__glow why-randomverse__glow--one"></div>
         <div class="why-randomverse__glow why-randomverse__glow--two"></div>
@@ -517,8 +519,7 @@
         </div>
       </section>
 
-      <!-- FOR USERS -->
-
+      <!-- For Users -->
       <section id="for-users" class="section for-users">
         <div class="for-users__glow for-users__glow--one"></div>
         <div class="for-users__glow for-users__glow--two"></div>
@@ -549,9 +550,7 @@
 
               <div class="for-users__feature-content">
                 <span class="for-users__feature-number">01</span>
-
                 <h3>استكشف بحريّة</h3>
-
                 <p>
                   تصفّح Randomverse دون إنشاء حساب. ابدأ مباشرة، واكتشف شيئاً
                   غير متوقع، وواصل الاستكشاف.
@@ -567,9 +566,7 @@
 
                 <div>
                   <span class="user-feature__number">02</span>
-
                   <h3>احفظ ما تجده</h3>
-
                   <p>
                     احتفظ بالمنشورات التي تلفت انتباهك في المفضلة وعد إليها
                     لاحقاً.
@@ -584,9 +581,7 @@
 
                 <div>
                   <span class="user-feature__number">03</span>
-
                   <h3>أنشئ مساحتك</h3>
-
                   <p>
                     أنشئ ملفاً شخصياً واجعل لك ركناً خاصاً بك في Randomverse.
                   </p>
@@ -600,9 +595,7 @@
 
                 <div>
                   <span class="user-feature__number">04</span>
-
                   <h3>ابقَ متحكماً</h3>
-
                   <p>
                     أبلغ عن المحتوى غير المناسب وساهم في إبقاء الاكتشاف ممتعاً
                     للجميع.
@@ -614,8 +607,7 @@
         </div>
       </section>
 
-      <!-- FOR CREATORS -->
-
+      <!-- For Creators -->
       <section id="for-creators" class="section for-creators">
         <div class="for-creators__glow for-creators__glow--one"></div>
         <div class="for-creators__glow for-creators__glow--two"></div>
@@ -645,9 +637,7 @@
 
               <div class="for-creators__feature-content">
                 <span class="for-creators__feature-number">01</span>
-
                 <h3>دع الآخرين يكتشفونك</h3>
-
                 <p>
                   تصبح منشوراتك جزءاً من تجربة الاكتشاف العالمية في Randomverse،
                   مما يمنح أشخاصاً حول العالم فرصة لمصادفة ما تشاركه.
@@ -663,9 +653,7 @@
 
                 <div>
                   <span class="creator-feature__number">02</span>
-
                   <h3>أنشئ وشارك</h3>
-
                   <p>
                     شارك الصور أو مقاطع الفيديو أو النصوص دون ضغط لتحقيق أداء
                     معين أو التنافس أو الالتزام بقالب محدد.
@@ -680,9 +668,7 @@
 
                 <div>
                   <span class="creator-feature__number">03</span>
-
                   <h3>رؤى التفاعل</h3>
-
                   <p>
                     تعرّف على كيفية اكتشاف الأشخاص لما تشاركه وكيفية تفاعلهم
                     معه.
@@ -694,8 +680,7 @@
         </div>
       </section>
 
-      <!-- PRIVACY -->
-
+      <!-- Privacy -->
       <section id="privacy" class="section privacy">
         <div class="privacy__glow privacy__glow--one"></div>
         <div class="privacy__glow privacy__glow--two"></div>
@@ -722,7 +707,6 @@
 
                   <div>
                     <h3>تصفّح دون حساب</h3>
-
                     <p>
                       استكشف Randomverse دون التسجيل أو إنشاء ملف شخصي. لا تحتاج
                       إلى حساب إلا لميزات مثل النشر والمفضلة وتخصيص الملف
@@ -736,7 +720,6 @@
 
                   <div>
                     <h3>استخدام هادف للبيانات</h3>
-
                     <p>
                       نجمع ونستخدم المعلومات التي تساعدنا على تشغيل Randomverse
                       وفهم كيفية استخدام المنصة، بما في ذلك معرفة الأماكن التي
@@ -750,7 +733,6 @@
 
                   <div>
                     <h3>الاكتشاف يبقى محور التجربة</h3>
-
                     <p>
                       لا يعتمد اكتشاف المحتوى على ملفك الشخصي أو شعبية المنشورات
                       أو موقعك، كما لا يتم تخصيص الموجز بناءً على تفاعلاتك
@@ -781,9 +763,11 @@
         </div>
       </section>
 
+      <!-- Founder -->
       <section id="behind-randomverse" class="section founder">
         <div class="founder__glow founder__glow--one"></div>
         <div class="founder__glow founder__glow--two"></div>
+
         <div class="container">
           <div class="founder__layout">
             <div class="founder__portrait reveal">
@@ -799,17 +783,18 @@
 
               <div class="founder__identity">
                 <span class="founder__name">محمد بكير</span>
-                <span class="founder__role"> المؤسس ومهندس البرمجيات </span>
+                <span class="founder__role">المؤسس ومهندس البرمجيات</span>
 
                 <div class="founder__links">
                   <a
                     href="https://mohammed-bokir.pages.dev"
                     target="_blank"
                     rel="noopener noreferrer"
-                    aria-label="Personal page link"
+                    aria-label="الصفحة الشخصية"
                   >
                     الصفحة الشخصية
                   </a>
+
                   <a
                     href="https://ae.linkedin.com/in/mohammed-bokir-b75548451/"
                     target="_blank"
@@ -860,6 +845,7 @@
         </div>
       </section>
 
+      <!-- Featured Elsewhere -->
       <section
         id="featured-elsewhere"
         class="section section--compact featured-elsewhere"
@@ -885,17 +871,17 @@
               rel="noopener noreferrer"
               aria-label="اقرأ مراجعة Randomverse اليابانية على Peaky AI LAB"
             >
-              <span class="featured-elsewhere__source"
-                >Peaky AI LAB · اليابان</span
-              >
+              <span class="featured-elsewhere__source">
+                Peaky AI LAB · اليابان
+              </span>
 
               <h3>منصة بلا خوارزميات لاكتشاف المحتوى.</h3>
 
               <div class="featured-elsewhere__meta">
                 <span>مراجعة للمنتج · ★★★★☆</span>
-                <span class="featured-elsewhere__arrow" aria-hidden="true"
-                  >↗</span
-                >
+                <span class="featured-elsewhere__arrow" aria-hidden="true">
+                  ↗
+                </span>
               </div>
             </a>
 
@@ -912,17 +898,16 @@
 
               <div class="featured-elsewhere__meta">
                 <span>دليل لصنّاع المحتوى</span>
-                <span class="featured-elsewhere__arrow" aria-hidden="true"
-                  >↗</span
-                >
+                <span class="featured-elsewhere__arrow" aria-hidden="true">
+                  ↗
+                </span>
               </div>
             </a>
           </div>
         </div>
       </section>
 
-      <!-- FINAL CTA -->
-
+      <!-- Final CTA -->
       <section id="try-randomverse" class="section final-cta">
         <div class="final-cta__glow final-cta__glow--one"></div>
         <div class="final-cta__glow final-cta__glow--two"></div>
@@ -956,13 +941,15 @@
       </section>
     </main>
 
-    <!-- FOOTER -->
-
+    <!-- Footer -->
     <footer class="site-footer">
       <div class="container">
         <div class="site-footer__main">
           <div class="site-footer__brand">
-            <a href="./" aria-label="الصفحة الرئيسية لـ Randomverse">
+            <a
+              href="https://randomverse-social.vercel.app/"
+              aria-label="الصفحة الرئيسية لـ Randomverse"
+            >
               <img src="../assets/logo/logo.png" alt="Randomverse" />
             </a>
 
@@ -973,19 +960,15 @@
             <div class="site-footer__group">
               <span>استكشف</span>
 
-              <a href="#what-is-randomverse"> ما هو Randomverse؟ </a>
-
-              <a href="#why-randomverse"> لماذا Randomverse؟ </a>
-
-              <a href="#for-users"> للمستخدمين </a>
-
-              <a href="#for-creators"> لصنّاع المحتوى </a>
-
-              <a href="#privacy"> الخصوصية </a>
-
+              <a href="#what-is-randomverse">ما هو Randomverse؟</a>
+              <a href="#the-idea">الفكرة</a>
+              <a href="#philosophy">الفلسفة</a>
+              <a href="#why-randomverse">لماذا Randomverse؟</a>
+              <a href="#for-users">للمستخدمين</a>
+              <a href="#for-creators">لصنّاع المحتوى</a>
+              <a href="#privacy">الخصوصية</a>
               <a href="#behind-randomverse">خلف Randomverse</a>
-
-              <a class="site-nav__language" href="../"> English </a>
+              <a class="site-nav__language" href="../">English</a>
             </div>
 
             <div class="site-footer__group">
@@ -1048,7 +1031,6 @@
 
         <div class="site-footer__bottom">
           <p>بُني بدافع الفضول.</p>
-
           <p>© 2026 Randomverse</p>
         </div>
       </div>
