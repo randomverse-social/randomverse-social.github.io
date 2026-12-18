@@ -168,6 +168,12 @@ p {
   padding-block: 120px;
 }
 
+#main-content > .section,
+#main-content > .hero {
+  overflow-x: clip;
+  overflow-y: visible;
+}
+
 .section--compact {
   padding-block: 80px;
 }
