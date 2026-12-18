@@ -48,6 +48,9 @@
 
   display: flex;
 
+  width: calc(100% - 32px);
+  max-width: none;
+
   align-items: center;
   justify-content: space-between;
 
@@ -279,7 +282,7 @@
    TABLET / MOBILE
    ========================================================= */
 
-@media (max-width: 900px) {
+@media (max-width: 1200px) {
   .site-nav__links {
     display: none;
   }

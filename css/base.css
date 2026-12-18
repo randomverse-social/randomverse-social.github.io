@@ -163,7 +163,8 @@ p {
   margin-inline: auto;
 }
 
-.section {
+.section,
+.section--compact {
   position: relative;
   padding-block: 120px;
 }
@@ -173,11 +174,6 @@ p {
   overflow-x: clip;
   overflow-y: visible;
 }
-
-.section--compact {
-  padding-block: 80px;
-}
-
 
 /* =========================================================
    BACKGROUND / ATMOSPHERE
@@ -401,12 +397,9 @@ p {
     --content-padding: 20px;
   }
 
-  .section {
-    padding-block: 88px;
-  }
-
+  .section,
   .section--compact {
-    padding-block: 64px;
+    padding-block: 88px;
   }
 
   .section-title {
@@ -420,7 +413,8 @@ p {
     --content-padding: 16px;
   }
 
-  .section {
+  .section,
+  .section--compact {
     padding-block: 72px;
   }
 

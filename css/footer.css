@@ -165,10 +165,6 @@
    ========================================================= */
 
 @media (max-width: 800px) {
-  .final-cta {
-    min-height: 70vh;
-  }
-
   .final-cta__content h2 {
     font-size: 4rem;
   }
@@ -186,10 +182,6 @@
    ========================================================= */
 
 @media (max-width: 520px) {
-  .final-cta {
-    min-height: 68vh;
-  }
-
   .final-cta__content h2 {
     font-size: 3rem;
     letter-spacing: -0.045em;
