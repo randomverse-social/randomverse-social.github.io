@@ -102,7 +102,7 @@
 .site-nav__links>a:not(.site-nav__cta) {
   position: relative;
 
-  padding: 9px 11px;
+  padding: 9px 6px;
 
   color: var(--secondary-text);
 
@@ -121,8 +121,8 @@
 
   position: absolute;
 
-  left: 11px;
-  right: 11px;
+  left: 6px;
+  right: 6px;
   bottom: 4px;
 
   height: 1px;
