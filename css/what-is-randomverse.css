@@ -53,16 +53,24 @@
 .what-is__card--main {
   position: relative;
 
-  width: 100vw;
-  max-width: none;
-
-  margin-inline-start: calc(50% - 50vw);
+  width: 100%;
 
   padding: 48px;
 
-  box-sizing: border-box;
-
   overflow: hidden;
+
+  background:
+    linear-gradient(145deg,
+      rgba(34, 38, 58, 0.76),
+      rgba(24, 27, 43, 0.72));
+
+  border: 1px solid rgba(255, 255, 255, 0.055);
+  border-radius: var(--radius-lg);
+
+  box-shadow: var(--shadow-soft);
+
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
 
   z-index: 2;
 }
