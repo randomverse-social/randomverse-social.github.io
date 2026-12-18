@@ -53,10 +53,10 @@
 .what-is__card--main {
   position: relative;
 
-  width: calc(100% + (var(--content-padding) * 2));
+  width: 100vw;
   max-width: none;
 
-  margin-left: calc(var(--content-padding) * -1);
+  margin-inline-start: calc(50% - 50vw);
 
   padding: 48px;
 
@@ -265,10 +265,6 @@
   }
 
   .what-is__card--main {
-    width: calc(100% + (var(--content-padding) * 2));
-
-    margin-left: calc(var(--content-padding) * -1);
-
     padding: 34px;
   }
 
@@ -289,10 +285,6 @@
   }
 
   .what-is__card--main {
-    width: calc(100% + (var(--content-padding) * 2));
-
-    margin-left: calc(var(--content-padding) * -1);
-
     padding: 26px;
   }
 
